@@ -1,133 +1,207 @@
-> Note: The first 32 examples are ports of the examples including with vbConsoleGameEngine and, as such, retain the associated "low-resolution" and "limited-color" style related to the game engine targeting the Command Prompt (text-mode) display.
+# Examples
 
-[01 - Empty](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/01%20-%20Empty)
+Here is a list of the examples available along with a brief description, a link to the source as well as (if available) a link to @javidx9's video that inspired the related example.
+
+## 01 - Empty
 
 Demonstrates the "boiler plate" necessary to get started.
 
-[02 - HelloWorld](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/02%20-%20HelloWorld)
+- [ [Source](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/01%20-%20Empty) ]
+
+## 02 - Hello World
 
 Provides a few examples (toggled using the spacebar) of some of more simplistic drawing capabilities.
 
-[03 - Mazes](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/03%20-%20Mazes)
+- [ [Source](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/02%20-%20HelloWorld) ]
 
-Demonstrates the Recursive Back-tracker algorithm to generate a maze.  [@javidx9's video](https://youtu.be/Y37-gB83HKE?si=xS7gQwCwelrYubj2)
+## 03 - Mazes
 
-[04 - GameOfLife](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/04%20-%20GameOfLife)
+Demonstrates the Recursive Back-tracker algorithm to generate a maze.  
 
-John Conway's Game of Life demonstrating cellular automata. [@javidx9's video](https://youtu.be/E7CxMHsYzSs?si=Z-aTrsJG7A82Aph8)
+- [ [Source](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/03%20-%20Mazes) ]
+- [ [@javidx9's video](https://youtu.be/Y37-gB83HKE?si=xS7gQwCwelrYubj2) ]
 
-[05 - RetroArcadeRacer](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/05%20-%20RetroArcadeRacer)
+## 04 - Game of Life
 
-A simple racing game example similar to Pole Position. [@javidx9's video](https://youtu.be/KkMZI5Jbf18?si=_7aVeA9RcbQajHdw)
+John Conway's Game of Life demonstrating cellular automata.
 
-06 - Splines1
+- [ [04 - GameOfLife](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/04%20-%20GameOfLife) ]
+- [ [@javidx9's video](https://youtu.be/E7CxMHsYzSs?si=Z-aTrsJG7A82Aph8) ]
 
-An example demonstrating Catmull-Rom Splines which offer a way to have curves in your applications. Explores programming related to spline paths and loops that can also be applied to NPC movement. [@javidx9's video](https://youtu.be/9_aJGUTePYo?si=NUO2sLYGEOmaCE4M)
+## 05 - Retro Arcade Racer
 
-07 - Frogger
+A simple racing game example similar to Pole Position. 
 
-Yup, it's a game of Frogger. [@javidx9's video](https://youtu.be/QJnZ5QmpXOE?si=7Gw5ZR0sDwi-bPNg)
+- [ [05 - RetroArcadeRacer](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/05%20-%20RetroArcadeRacer) ]
+- [ [@javidx9's video](https://youtu.be/KkMZI5Jbf18?si=_7aVeA9RcbQajHdw) ]
 
-08 - Asteroids
+## 06 - Splines #1
 
-And now for Asteroids. [@javidx9's video](https://youtu.be/QgDR8LrRZhk?si=7A_QvqjTLL6biYw2)
+An example demonstrating Catmull-Rom Splines which offer a way to have curves in your applications. Explores programming related to spline paths and loops that can also be applied to NPC movement.
 
-09 - Splines2
+- [ [@javidx9's video](https://youtu.be/9_aJGUTePYo?si=NUO2sLYGEOmaCE4M) ]
 
-Continuing the example started in Splines1, this demonstrates how to move objects around a spline with a consistent velocity. [@javidx9's video](https://youtu.be/DzjtU4WLYNs?si=ViOokYkFfCVggoa-)
+## 07 - Frogger
 
-10 - WebCam
+Yup, it's a game of Frogger.
 
-A rough example demonstrating displaying video in a from a webcam while converting pixel RGB values into characters with a limited palette and looking "good" (originally targeting Command Prompt). [@javidx9's video](https://youtu.be/pk1Y_26j1Y4?si=ETrzBi4qT2fPYNBo)
+- [ [@javidx9's video](https://youtu.be/QJnZ5QmpXOE?si=7Gw5ZR0sDwi-bPNg) ]
 
-11 - PathFinding_AStar
+## 08 - Asteroids
 
-Demonstrates an implementation of the A* path finding algorithm. [@javidx9's video](https://youtu.be/icZj67PTFhc?si=ggeXWPmoxh9dBucT)
+And now for Asteroids.
 
-12 - CommandLineFPS_2
+- [ [@javidx9's video](https://youtu.be/QgDR8LrRZhk?si=7A_QvqjTLL6biYw2) ]
 
-A first-person shooter like engine (originally targeting Command Prompt). [@javidx9's video](https://youtu.be/HEb2akswCcw?si=S3svSvs7o9tdKH8m)
+## 09 - Splines #2
 
-13 - PerlinNoise
+Continuing the example started in Splines1, this demonstrates how to move objects around a spline with a consistent velocity.
 
-Demonstrates the approximation of the Perlin Noise algorithm for use in game design. [@javidx9's video](https://youtu.be/6-0UaeJBumA?si=RDNBOuNey22ZNRba)
+- [ [@javidx9's video](https://youtu.be/DzjtU4WLYNs?si=ViOokYkFfCVggoa-) ]
 
-14 - FlappyBird
+## 10 - WebCam
 
-Yes... FlappyBird (originally targeting Command Prompt) which demonstrates levels that never end and introducing basic game physics. [@javidx9's video](https://youtu.be/b6A4XHkTjs8?si=Ofg5QQfgAOLOaeBm)
+A rough example demonstrating displaying video in a from a webcam while converting pixel RGB values into characters with a limited palette and looking "good" (originally targeting Command Prompt). 
 
-15 - AR_OpticFlow
+- [ [@javidx9's video](https://youtu.be/pk1Y_26j1Y4?si=ETrzBi4qT2fPYNBo) ]
 
-Demonstrates a brute-force implementation of an Optical Flow algorithm. [@javidx9's video](https://youtu.be/aNtzgoEGC1Y?si=3LPyou_hsbdnKx2s)
+## 11 - Path Finding A-Star
 
-16 - Worms1
+Demonstrates an implementation of the A* path finding algorithm.
 
-A Worms-like game. In part 1 focuses on adding game units, particles and some physics. [@javidx9's video](https://youtu.be/EHlaJvQpW3U?si=_3-hXJzoGtJGdFpX)
+- [ [@javidx9's video](https://youtu.be/icZj67PTFhc?si=ggeXWPmoxh9dBucT) ]
 
-17 - Worms2
+## 12 - Command Line FPS #2
 
-A Worms-like game. In part 2 focuses on user input, cameras and state machines. [@javidx9's video](https://youtu.be/pV2qYJjCdxM?si=Qsdhz44zqdQj3dgg)
+A first-person shooter like engine (originally targeting Command Prompt).
 
-18 - Worms3
+- [ [@javidx9's video](https://youtu.be/HEb2akswCcw?si=S3svSvs7o9tdKH8m) ]
 
-A Worms-like game. In part 3 focuses fit and finish; including unit AI. [@javidx9's video](https://youtu.be/NKK5tIRZqyQ?si=GZeiE0CabOl8PNMQ)
+## 13 - Perlin Noise
 
-19 - Balls1
+Demonstrates the approximation of the Perlin Noise algorithm for use in game design.
 
-Collision detection for circles. [@javidx9's video](https://youtu.be/LPzyNOHY3A4?si=BR-OVPPOw1R68uAF)
+- [ [@javidx9's video](https://youtu.be/6-0UaeJBumA?si=RDNBOuNey22ZNRba) ]
 
-20 - Balls2
+## 14 - FlappyBird
 
-Improves the circle physics-based engine, introduces a more accurate method for tracking time for use in simulations as well as implements an arbitrary edge object that can be used to displace and deflect balls. [@javidx9's video](https://youtu.be/ebq7L2Wtbl4?si=1dfRi9oZ6I70BCTn)
+Yes... FlappyBird (originally targeting Command Prompt) which demonstrates levels that never end and introducing basic game physics.
 
-21 - PlatformGame1
+- [ [@javidx9's video](https://youtu.be/b6A4XHkTjs8?si=Ofg5QQfgAOLOaeBm) ]
 
-Demonstrates a simple yet smooth tile-based 2D platform jumper. [@javidx9's video](https://youtu.be/oJvJZNyW_rw?si=jeR7LLD81Gdfmxmz)
+## 15 - Augmented Reality - OpticFlow
 
-22 - RolePlayingGame
+Demonstrates a brute-force implementation of an Optical Flow algorithm.
 
-Creating a top-down roleplaying game. [@javidx9's video 1](https://youtu.be/xXXt3htgDok?si=g1gTYcmRlW8QDuuZ), [@javidx9's video 2](https://youtu.be/AWY_ITpldRk?si=8-qwZpmQx87VJHX3), [@javidx9's video 3](https://youtu.be/UcNSb-m4YQU?si=c_vVmuokPiLnNzBH), [@javidx9's video 4](https://youtu.be/AnyoUfeNZ1Y?si=R-ZzHGX5aBNoBe3I)
+- [ [@javidx9's video](https://youtu.be/aNtzgoEGC1Y?si=3LPyou_hsbdnKx2s) ]
 
-23 - Breakout
+## 16 - Worms #1
 
-A very quick-and-dirty Breakout-style game. [@javidx9's video](https://youtu.be/Il6kREcjdzE?si=2wMCynK-PxQRhfSL)
+A Worms-like game. In part 1 focuses on adding game units, particles and some physics.
 
-24 - Pseudo3dPlanesMode7
+- [ [@javidx9's video](https://youtu.be/EHlaJvQpW3U?si=_3-hXJzoGtJGdFpX) ]
 
-Demonstrates a pseudo 3D style display similar in style to the MODE7 implementation on the Super Nintendo. [@javidx9's video](https://youtu.be/ybLZyY655iY?si=8Zi2mjCVMRzjgX4R)
+## 17 - Worms #2
 
-25 - RacingLines
+A Worms-like game. In part 2 focuses on user input, cameras and state machines.
 
-Examines a framework to experiment with different racing lines along a parametric track. [@javidx9's video](https://youtu.be/FlieT66N9OM?si=C79a1tqjEA6OGTYU)
+- [ [@javidx9's video](https://youtu.be/pV2qYJjCdxM?si=Qsdhz44zqdQj3dgg) ]
 
-26 - PanAndZoom
+## 18 - Worms #3
 
-Demonstrates a technique to easily add panning and zooming to your application. [@javidx9's video](https://youtu.be/ZQ8qtAizis4?si=AQnvGtDelrD-LrcJ)
+A Worms-like game. In part 3 focuses fit and finish; including unit AI.
 
-27 - Engine3d1
+- [ [@javidx9's video](https://youtu.be/NKK5tIRZqyQ?si=GZeiE0CabOl8PNMQ) ]
 
-Introduces vertices and triangles resulting in a rotating cube in 2-axis. [@javidx9's video](https://youtu.be/ih20l3pJoeU?si=Z0HYEU-NPl_2B-rs)
+## 19 - Balls #1
 
-28 - Engine3d2
+Collision detection for circles.
 
-Continues from the previous and adds triangle culling. [@javidx9's video](https://youtu.be/XgMWc6LumG4?si=-w07I-3Vvl4lQRv8)
+- [ [@javidx9's video](https://youtu.be/LPzyNOHY3A4?si=BR-OVPPOw1R68uAF) ]
 
-29 - Engine3d3
+## 20 - Balls #2
 
-Implements cameras and clipping planes including working with points and matrices. [@javidx9's video](https://youtu.be/HXSuNxpCzdM?si=AKwjLG-aYDkVPxqQ)
+Improves the circle physics-based engine, introduces a more accurate method for tracking time for use in simulations as well as implements an arbitrary edge object that can be used to displace and deflect balls.
 
-30 - Engine3d4
+- [ [@javidx9's video](https://youtu.be/ebq7L2Wtbl4?si=1dfRi9oZ6I70BCTn) ]
 
-Adds texturing and depth buffers. [@javidx9's video](https://youtu.be/nBzCS-Y0FcY?si=6KVPBMfBac3vXU0I)
+## 21 - Platform Game #1
 
-31 - LevelMaker
+Demonstrates a simple yet smooth tile-based 2D platform jumper.
+
+- [ [@javidx9's video](https://youtu.be/oJvJZNyW_rw?si=jeR7LLD81Gdfmxmz) ]
+
+## 22 - Role Playing Game
+
+Creating a top-down roleplaying game.
+
+- [ [@javidx9's video 1](https://youtu.be/xXXt3htgDok?si=g1gTYcmRlW8QDuuZ) ]
+- [ [@javidx9's video 2](https://youtu.be/AWY_ITpldRk?si=8-qwZpmQx87VJHX3) ]
+- [ [@javidx9's video 3](https://youtu.be/UcNSb-m4YQU?si=c_vVmuokPiLnNzBH) ]
+- [ [@javidx9's video 4](https://youtu.be/AnyoUfeNZ1Y?si=R-ZzHGX5aBNoBe3I) ]
+
+## 23 - Breakout
+
+A very quick-and-dirty Breakout-style game.
+
+- [ [@javidx9's video](https://youtu.be/Il6kREcjdzE?si=2wMCynK-PxQRhfSL) ]
+
+## 24 - Pseudo 3D "Planes MODE7"
+
+Demonstrates a pseudo 3D style display similar in style to the MODE7 implementation on the Super Nintendo.
+
+- [ [@javidx9's video](https://youtu.be/ybLZyY655iY?si=8Zi2mjCVMRzjgX4R) ]
+
+## 25 - Racing Lines
+
+Examines a framework to experiment with different racing lines along a parametric track.
+
+- [ [@javidx9's video](https://youtu.be/FlieT66N9OM?si=C79a1tqjEA6OGTYU) ]
+
+## 26 - Pan and Zoom
+
+Demonstrates a technique to easily add panning and zooming to your application.
+
+- [ [@javidx9's video](https://youtu.be/ZQ8qtAizis4?si=AQnvGtDelrD-LrcJ) ]
+
+## 27 - Engine 3D #1
+
+Introduces vertices and triangles resulting in a rotating cube in 2-axis.
+
+- [ [@javidx9's video](https://youtu.be/ih20l3pJoeU?si=Z0HYEU-NPl_2B-rs) ]
+
+## 28 - Engine 3D #2
+
+Continues from the previous and adds triangle culling.
+
+- [ [@javidx9's video](https://youtu.be/XgMWc6LumG4?si=-w07I-3Vvl4lQRv8) ]
+
+## 29 - Engine 3D #3
+
+Implements cameras and clipping planes including working with points and matrices.
+
+- [ [@javidx9's video](https://youtu.be/HXSuNxpCzdM?si=AKwjLG-aYDkVPxqQ) ]
+
+## 30 - Engine 3D #4
+
+Adds texturing and depth buffers.
+
+- [ [@javidx9's video](https://youtu.be/nBzCS-Y0FcY?si=6KVPBMfBac3vXU0I) ]
+
+## 31 - Level Maker
 
 A crude level editor.
 
-32 - SpriteEditor
+## 32 - Sprite Editor
 
 A basic sprite editor.
 
 ---
 
-33 - ShadowCasting2D
+The above examples are ports of the of what was originally done using vbConsoleGameEngine (and olc::ConsoleGameEngine) and, as such, may still retain the associated "low-resolution" and "limited-color" style related to the game engine targeting the Command Prompt (text-mode) display.
+
+The following are not available for vbConsoleGameEngine.
+
+---
+
+## 33 - Shadow Casting 2D
