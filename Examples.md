@@ -211,3 +211,81 @@ The following are not available for vbConsoleGameEngine.
 ---
 
 ## 33 - Shadow Casting 2D
+
+- [ [@javidx9's video](https://youtu.be/fc3nnG2CG8U?si=9vWyEgy09v8ekSS2) ]
+
+## 34 - Sprite Transformation
+
+- [ [@javidx9's video](https://youtu.be/zxwLN2blwbQ?si=RDYPrB4sICUMUrbG) ]
+
+## 35 - Path Finding A-Star - Wave Propagation
+
+- [ [@javidx9's video](https://youtu.be/0ihciMKlcP8?si=IMNIC0w3aonw2xRh) ]
+
+## 36 - Car Crime City #1
+
+- [ [@javidx9's video](https://youtu.be/mD6b_hP17WI?si=L8jNm0BvFe_wNr3h) ]
+
+## 37 - Polygon Collisions #1
+
+- [ [@javidx9's video](https://youtu.be/7Ik2vowGcU0?si=-hpI4VWdi0VgWVfg) ]
+
+## 38 - Polymorphism
+
+- [ [@javidx9's video](https://youtu.be/kxKKHKSMGIg?si=heGHIH990rRTPAKr) ]
+
+## 39 - *Embedding Lua*
+
+- [ [@javidx9's video](https://youtu.be/4l5HdmPoynw?si=-3C3JC1xupVHhEZI) ]
+
+## 40 - Car Crime City #1
+
+- [ [@javidx9's video](https://youtu.be/fIV6P1W-wuo?si=EjMg7jjk5NF1g8nx) ]
+
+## 41 - 8-Bits of Image Processing
+
+- [ [@javidx9's video](https://youtu.be/mRM5Js3VLCk?si=txZTGau0aI8kFV3v) ]
+
+## 42 - NES #1
+
+- [ [@javidx9's video](https://youtu.be/F8kx56OZQhg?si=v8GfdGNJtB5gAvIy) ]
+
+## 43 - NES #2
+
+- [ [@javidx9's video](https://youtu.be/8XmxKPJDGU0?si=GoE_MlalyqCOicPp) ]
+
+## 44 - NES #3
+
+- [ [@javidx9's video](https://youtu.be/xdzOvpYPmGE?si=gk1bz_zmEN9E1iQA) ]
+
+## 45 - NES #4
+
+- [ [@javidx9's video](https://youtu.be/-THeUXqR3zY?si=WHyEvidKZXGuYyOz) ]
+
+## 46 - NES #5
+
+- [ [@javidx9's video](https://youtu.be/cksywUTZxlY?si=4FDdLjF6VhL8bKIi) ]
+
+## 47 - Isometric Tiles
+
+- [ [@javidx9's video](https://youtu.be/ukkbNKTgf5U?si=DrVToVmK2yr8DpCJ) ]
+
+## 48 - NES #6
+
+- [ [@javidx9's video](https://youtu.be/72dI7dB3ZvQ?si=BQ6kS0zlWq-UV4VP) ]
+
+## 49 - Procedural Generation
+
+- [ [@javidx9's video](https://youtu.be/ZZY9YE7rZJw?si=EjrjCFo1tZtgJyGf) ]
+
+## 50 - Retro Pop-Up Menu System
+
+- [ [@javidx9's video](https://youtu.be/jde1Jq5dF0E?si=aeTcmGy0doibz5xn) ]
+
+## 51 - NES #7
+
+- [ [@javidx9's video](https://youtu.be/AAcEk5pWXPY?si=FMTVKKwB78EKqFXF) ]
+
+## 52 - MIDI
+
+- [ [@javidx9's video](https://youtu.be/040BKtnDdg0?si=rcIxR2BEbyNSKzSE) ]
