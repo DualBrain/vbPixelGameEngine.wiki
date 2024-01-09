@@ -1,5 +1,3 @@
-# Examples
-
 Here is a list of the examples available along with a brief description, a link to the source as well as (if available) a link to @javidx9's video that inspired the related example.
 
 ## 01 - Empty
