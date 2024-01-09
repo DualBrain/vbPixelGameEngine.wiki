@@ -16,7 +16,7 @@ Demonstrates the Recursive Back-tracker algorithm to generate a maze.  [@javidx9
 
 John Conway's Game of Life demonstrating cellular automata. [@javidx9's video: What are Cellular Automata?](https://youtu.be/E7CxMHsYzSs?si=Z-aTrsJG7A82Aph8)
 
-05 - RetroArcadeRacer
+[05 - RetroArcadeRacer](https://github.com/DualBrain/vbPixelGameEngine/tree/main/samples/05%20-%20RetroArcadeRacer)
 
 A simple racing game example similar to Pole Position. [@javidx9's video: Code-It-Yourself! Retro Arcade Racing Game - Programming from Scratch (Quick and Simple C++)](https://youtu.be/KkMZI5Jbf18?si=_7aVeA9RcbQajHdw)
 
