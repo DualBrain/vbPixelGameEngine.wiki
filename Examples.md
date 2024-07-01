@@ -290,6 +290,12 @@ The following are not available for vbConsoleGameEngine.
 
 - [ [@javidx9's video](https://youtu.be/040BKtnDdg0?si=rcIxR2BEbyNSKzSE) ]
 
+---
+
+Note: It is about this time that the announcement of olc::PixelGameEngine 2.0 is announced.
+
+---
+
 ## 53 - Dungeon Warping
 
 ## 54 - Brute Force
