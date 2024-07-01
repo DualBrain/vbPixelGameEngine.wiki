@@ -289,3 +289,59 @@ The following are not available for vbConsoleGameEngine.
 ## 52 - MIDI
 
 - [ [@javidx9's video](https://youtu.be/040BKtnDdg0?si=rcIxR2BEbyNSKzSE) ]
+
+## 53 - Dungeon Warping
+
+## 54 - Brute Force
+
+## 55 - Tile/Rectangle Collisions and Resolution
+
+## 56 - Automated Sequences via Lua
+
+## 57 - Integral Images
+
+## 58 - Ray Cast World!
+
+## 59 - MMO Client/Server, ASIO and Framework Basics #1
+
+## 60 - MMO Client/Server, ASIO and Framework Basics #2
+
+## 61 - MMO Client/Server, ASIO and Framework Basics #3
+
+## 62 - Circle vs Rectangle Collision
+
+## 63 - MMO Client/Server, ASIO and Framework Basics #4
+
+## 64 - Super Fast Ray Casting in Tiled Worlds using DDA
+
+## 65 - Compiling for web browsers!
+
+## 66 - Five Dice Games
+
+## 67 - Dithering with Floyd-Steinberg
+
+## 68 - Quirky Quad Trees #1
+
+## 69 - Quirky Quad Trees #2
+
+## 70 - Fixed point numbers
+
+## 71 - Text/Commands/Sounds
+
+## 72 - Serialising/Deserialising Structured memory to disk
+
+## 73 - Texture Sampling #1
+
+## 74 - Texture Sampling #2
+
+## 75 - 2D Geometry Library
+
+## 76 - Embedding Lua #3
+
+## 77 - DIY Programming Language #1
+
+## 78 - DIY Programming Language #2
+
+## 79 - Tinkering with Spirographs
+
+- [ [@javidx9's video](https://youtu.be/AY99hF3kVH8?si=pKwXrx6BQmn_jaVY) ]
